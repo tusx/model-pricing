@@ -425,8 +425,8 @@
       {
         "id": "deepseek/deepseek-v4.1-flash-1017",
         "name": "DeepSeek V4.1 Flash 1017",
-        "input": 0.045,
-        "output": 0.25,
+        "input": 0.04,
+        "output": 0.3,
         "context": 1048576
       },
       {
@@ -2194,7 +2194,7 @@
         "context": 4096
       }
     ],
-    "checked": "2026-12-27T00:48:15+00:00"
+    "checked": "2026-12-27T00:53:57+00:00"
   },
   "plus": {
     "provider": "openai",
@@ -2206,7 +2206,7 @@
         "monthly": 20.0
       }
     ],
-    "checked": "2026-12-27T00:48:15+00:00"
+    "checked": "2026-12-27T00:53:58+00:00"
   },
   "pro": {
     "provider": "openai",
@@ -2226,7 +2226,7 @@
         "monthly": 500.0
       }
     ],
-    "checked": "2026-12-27T00:48:15+00:00"
+    "checked": "2026-12-27T00:53:58+00:00"
   },
   "claude": {
     "provider": "anthropic",
@@ -2246,7 +2246,7 @@
         "monthly": 200.0
       }
     ],
-    "checked": "2026-12-27T00:48:15+00:00"
+    "checked": "2026-12-27T00:53:58+00:00"
   },
   "copilot": {
     "provider": "github",
@@ -2266,7 +2266,7 @@
         "monthly": 100.0
       }
     ],
-    "checked": "2026-12-27T00:48:21+00:00"
+    "checked": "2026-12-27T00:53:58+00:00"
   },
   "vibe": {
     "provider": "mistralai",
@@ -2282,6 +2282,6 @@
         "monthly": 74.99
       }
     ],
-    "checked": "2026-12-27T00:48:16+00:00"
+    "checked": "2026-12-27T00:53:58+00:00"
   }
 }
