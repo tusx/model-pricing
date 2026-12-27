@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Compare AI model API prices and monthly subscriptions. Estimate your token costs with daily pricing updates.">
+<title>Model Pricing</title>
+<link rel="icon" href="assets/mark.svg">
+<link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a href="#api" class="brand"><img src="assets/mark.svg" alt="">Model Pricing</a>
+<nav aria-label="Pricing tools">
+<a href="#api"><i data-icon="chart"></i>API Pricing</a>
+<a href="#subscriptions"><i data-icon="card"></i>Subscriptions</a>
+<a href="#calculator"><i data-icon="calc"></i>Calculator</a>
+</nav>
+<div class="tools">
+<button id="theme" class="icon" aria-label="Toggle theme"></button>
+<a class="icon" title="View on GitHub" aria-label="View on GitHub" href="https://github.com/tusx/model-pricing" target="_blank" rel="noopener"><img class="mono" src="assets/github.svg" alt=""></a>
+</div>
+</div></header>
+<main class="wrap" id="main"><p role="status">Loading prices…</p><noscript>Enable JavaScript to view prices.</noscript></main>
+<footer class="wrap"><span>Model Pricing · USD · Updated daily</span><button class="text" id="sources">Data sources &amp; methodology</button></footer>
+<dialog id="modal" aria-labelledby="modalTitle"></dialog>
+</body>
+</html>
